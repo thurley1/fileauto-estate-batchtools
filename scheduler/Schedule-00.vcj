@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisualCronExport Version="9.9.6" ExportedAt="2026-11-02T03:00:00Z">
+  <Jobs>
+    <Job Id="j-remittanceimport" Name="Remittance Import" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-remittanceimport" Type="Time" Active="true">
+          <Description>Every day at 07:07</Description>
+          <Time Kind="Daily" At="07:07:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-remittanceimport" Name="Run RemittanceImport" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\RemittanceImport\RemittanceImport.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-remittanceload" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-remittanceload" Name="Remittance Load" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-remittanceload" Type="Time" Active="true">
+          <Description>Every day at 08:14</Description>
+          <Time Kind="Daily" At="08:14:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-remittanceload" Name="Run RemittanceLoad" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\RemittanceLoad\RemittanceLoad.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-remittancepublish" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-remittancepublish" Name="Remittance Publish" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-remittancepublish" Type="Time" Active="true">
+          <Description>Every day at 09:21</Description>
+          <Time Kind="Daily" At="09:21:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-remittancepublish" Name="Run RemittancePublish" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\RemittancePublish\RemittancePublish.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-escrowimport" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-escrowimport" Name="Escrow Import" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-escrowimport" Type="Time" Active="true">
+          <Description>Every day at 10:28</Description>
+          <Time Kind="Daily" At="10:28:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-escrowimport" Name="Run EscrowImport" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\EscrowImport\EscrowImport.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-escrowload" Condition="Success" />
+        <Chain TargetJobId="j-remittanceimport" Condition="Error" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-escrowload" Name="Escrow Load" Active="true">
+      <Tasks>
+        <Task Id="k-j-escrowload" Name="Run EscrowLoad" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\EscrowLoad\EscrowLoad.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-escrowpublish" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-escrowpublish" Name="Escrow Publish" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-escrowpublish" Type="Time" Active="true">
+          <Description>Every day at 12:42</Description>
+          <Time Kind="Daily" At="12:42:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-escrowpublish" Name="Run EscrowPublish" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\EscrowPublish\EscrowPublish.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-boardingimport" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-boardingimport" Name="Boarding Import" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-boardingimport" Type="Time" Active="true">
+          <Description>Every day at 13:49</Description>
+          <Time Kind="Daily" At="13:49:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-boardingimport" Name="Run BoardingImport" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\BoardingImport\BoardingImport.exe</File>
+          </Execute>
+        </Task>
+        <!-- Nothing in the estate builds this any more. -->
+        <Task Id="k-gone-6" Name="Notify downstream" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\LegacyNotify\LegacyNotify.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-boardingload" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-boardingload" Name="Boarding Load" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-boardingload" Type="Time" Active="true">
+          <Description>Every day at 14:56</Description>
+          <Time Kind="Daily" At="14:56:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-boardingload" Name="Run BoardingLoad" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\BoardingLoad\BoardingLoadRunner.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-boardingpublish" Condition="Success" />
+      </Chains>
+    </Job>
+  </Jobs>
+</VisualCronExport>

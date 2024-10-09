@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisualCronExport Version="9.9.6" ExportedAt="2026-11-02T03:00:00Z">
+  <Jobs>
+    <Job Id="j-boardingpublish" Name="Boarding Publish" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-boardingpublish" Type="Time" Active="true">
+          <Description>Every day at 15:03</Description>
+          <Time Kind="Daily" At="15:03:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-boardingpublish" Name="Run BoardingPublish" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\BoardingPublish\BoardingPublish.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-investorimport" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-investorimport" Name="Investor Import" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-investorimport" Type="Time" Active="true">
+          <Description>Every day at 16:10</Description>
+          <Time Kind="Daily" At="16:10:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-investorimport" Name="Run InvestorImport" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\InvestorImport\InvestorImport.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-investorload" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-investorload" Name="Investor Load" Active="false">
+      <Triggers>
+        <Trigger Id="t-j-investorload" Type="Time" Active="true">
+          <Description>Every day at 17:17</Description>
+          <Time Kind="Daily" At="17:17:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-investorload" Name="Run InvestorLoad" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\InvestorLoad\InvestorLoad.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-investorpublish" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-investorpublish" Name="Investor Publish" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-investorpublish" Type="Time" Active="true">
+          <Description>Every day at 18:24</Description>
+          <Time Kind="Daily" At="18:24:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-investorpublish" Name="Run InvestorPublish" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\InvestorPublish\InvestorPublish.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-valuationimport" Condition="Success" />
+        <Chain TargetJobId="j-remittanceimport" Condition="Error" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-valuationimport" Name="Valuation Import" Active="true">
+      <Tasks>
+        <Task Id="k-j-valuationimport" Name="Run ValuationImport" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\ValuationImport\ValuationImport.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-valuationload" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-valuationload" Name="Valuation Load" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-valuationload" Type="Time" Active="true">
+          <Description>Every day at 20:38</Description>
+          <Time Kind="Daily" At="20:38:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-valuationload" Name="Run ValuationLoad" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\ValuationLoad\ValuationLoad.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-valuationpublish" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-valuationpublish" Name="Valuation Publish" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-valuationpublish" Type="Time" Active="true">
+          <Description>Every day at 21:45</Description>
+          <Time Kind="Daily" At="21:45:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-valuationpublish" Name="Run ValuationPublish" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\ValuationPublish\ValuationPublish.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-taxbillimport" Condition="Success" />
+      </Chains>
+    </Job>
+
+    <Job Id="j-taxbillimport" Name="TaxBill Import" Active="true">
+      <Triggers>
+        <Trigger Id="t-j-taxbillimport" Type="Time" Active="true">
+          <Description>Every day at 22:52</Description>
+          <Time Kind="Daily" At="22:52:00" />
+        </Trigger>
+      </Triggers>
+      <Tasks>
+        <Task Id="k-j-taxbillimport" Name="Run TaxBillImport" Type="Execute" Active="true">
+          <Execute>
+            <File>D:\Apps\TaxBillImport\TaxBillImport.exe</File>
+          </Execute>
+        </Task>
+      </Tasks>
+      <Chains>
+        <Chain TargetJobId="j-taxbillload" Condition="Success" />
+      </Chains>
+    </Job>
+  </Jobs>
+</VisualCronExport>

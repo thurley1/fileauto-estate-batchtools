@@ -1,0 +1,220 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 17
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemittanceImport", "src\RemittanceImport\RemittanceImport.csproj", "{4BE51BA8-0000-0000-0000-000000000002}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemittanceLoad", "src\RemittanceLoad\RemittanceLoad.csproj", "{10DAAD19-0000-0000-0000-000000000004}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemittancePublish", "src\RemittancePublish\RemittancePublish.csproj", "{26C4ABD0-0000-0000-0000-000000000006}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EscrowImport", "src\EscrowImport\EscrowImport.csproj", "{14ECAD72-0000-0000-0000-000000000008}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EscrowLoad", "src\EscrowLoad\EscrowLoad.csproj", "{3DC905F2-0000-0000-0000-00000000000A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EscrowPublish", "src\EscrowPublish\EscrowPublish.csproj", "{22E8B14E-0000-0000-0000-00000000000C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingImport", "src\BoardingImport\BoardingImport.csproj", "{3CCD81BD-0000-0000-0000-00000000000E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingLoad", "src\BoardingLoad\BoardingLoad.csproj", "{6972F6EB-0000-0000-0000-000000000010}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingPublish", "src\BoardingPublish\BoardingPublish.csproj", "{5AC0C766-0000-0000-0000-000000000012}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InvestorImport", "src\InvestorImport\InvestorImport.csproj", "{11C1424C-0000-0000-0000-000000000014}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InvestorLoad", "src\InvestorLoad\InvestorLoad.csproj", "{777B4E1C-0000-0000-0000-000000000016}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InvestorPublish", "src\InvestorPublish\InvestorPublish.csproj", "{1A3844C1-0000-0000-0000-000000000018}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ValuationImport", "src\ValuationImport\ValuationImport.csproj", "{74535974-0000-0000-0000-00000000001A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ValuationLoad", "src\ValuationLoad\ValuationLoad.csproj", "{4C0B5D20-0000-0000-0000-00000000001C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ValuationPublish", "src\ValuationPublish\ValuationPublish.csproj", "{12CBEB20-0000-0000-0000-00000000001E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillImport", "src\TaxBillImport\TaxBillImport.csproj", "{7E382E5D-0000-0000-0000-000000000020}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillLoad", "src\TaxBillLoad\TaxBillLoad.csproj", "{1C670004-0000-0000-0000-000000000022}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillPublish", "src\TaxBillPublish\TaxBillPublish.csproj", "{6B0FDC7A-0000-0000-0000-000000000024}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsuranceImport", "src\InsuranceImport\InsuranceImport.csproj", "{4971DCCB-0000-0000-0000-000000000026}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsuranceLoad", "src\InsuranceLoad\InsuranceLoad.csproj", "{032734E0-0000-0000-0000-000000000028}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsurancePublish", "src\InsurancePublish\InsurancePublish.csproj", "{3E0CED5D-0000-0000-0000-00000000002A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PayoffImport", "src\PayoffImport\PayoffImport.csproj", "{1D435B08-0000-0000-0000-00000000002C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PayoffLoad", "src\PayoffLoad\PayoffLoad.csproj", "{68E85D6F-0000-0000-0000-00000000002E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PayoffPublish", "src\PayoffPublish\PayoffPublish.csproj", "{5845E185-0000-0000-0000-000000000030}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillRebuild", "src\TaxBillRebuild\TaxBillRebuild.csproj", "{16018F75-0000-0000-0000-000000000032}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EscrowStage", "src\EscrowStage\EscrowStage.csproj", "{7A57114E-0000-0000-0000-000000000034}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DisbursementAudit", "src\DisbursementAudit\DisbursementAudit.csproj", "{5D531B4D-0000-0000-0000-000000000036}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DrawSync", "src\DrawSync\DrawSync.csproj", "{5F00BE37-0000-0000-0000-000000000038}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankFilePost", "src\BankFilePost\BankFilePost.csproj", "{7ABE8344-0000-0000-0000-00000000003A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TrailingDocMerge", "src\TrailingDocMerge\TrailingDocMerge.csproj", "{0CBB0886-0000-0000-0000-00000000003C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AppraisalDispatch", "src\AppraisalDispatch\AppraisalDispatch.csproj", "{1C131F15-0000-0000-0000-00000000003E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankFileRebuild", "src\BankFileRebuild\BankFileRebuild.csproj", "{26D9B21C-0000-0000-0000-000000000040}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StatementSweep", "src\StatementSweep\StatementSweep.csproj", "{552E5DAB-0000-0000-0000-000000000042}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CollateralDispatch", "src\CollateralDispatch\CollateralDispatch.csproj", "{6B7C52F7-0000-0000-0000-000000000044}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WatchlistIndex", "src\WatchlistIndex\WatchlistIndex.csproj", "{24D66293-0000-0000-0000-000000000046}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StatementIndex", "src\StatementIndex\StatementIndex.csproj", "{5CC801F1-0000-0000-0000-000000000048}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PayoffValidate", "src\PayoffValidate\PayoffValidate.csproj", "{5AD4CD8A-0000-0000-0000-00000000004A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsuranceRebuild", "src\InsuranceRebuild\InsuranceRebuild.csproj", "{458A187D-0000-0000-0000-00000000004C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ValuationConvert", "src\ValuationConvert\ValuationConvert.csproj", "{61E47310-0000-0000-0000-00000000004E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingPurge", "src\BoardingPurge\BoardingPurge.csproj", "{063D1CFF-0000-0000-0000-000000000050}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WatchlistLoad", "src\WatchlistLoad\WatchlistLoad.csproj", "{4248567B-0000-0000-0000-000000000052}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LockboxPurge", "src\LockboxPurge\LockboxPurge.csproj", "{58EF4C42-0000-0000-0000-000000000054}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ValuationStage", "src\ValuationStage\ValuationStage.csproj", "{2B354E7F-0000-0000-0000-000000000056}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillExport", "src\TaxBillExport\TaxBillExport.csproj", "{16194620-0000-0000-0000-000000000058}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsurancePurge", "src\InsurancePurge\InsurancePurge.csproj", "{35720E1E-0000-0000-0000-00000000005A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CustodialImport", "src\CustodialImport\CustodialImport.csproj", "{4D7A12F8-0000-0000-0000-00000000005C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TrailingDocNotify", "src\TrailingDocNotify\TrailingDocNotify.csproj", "{31E44649-0000-0000-0000-00000000005E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CollateralImport", "src\CollateralImport\CollateralImport.csproj", "{78EE7F92-0000-0000-0000-000000000060}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DrawSweep", "src\DrawSweep\DrawSweep.csproj", "{1CF29FC5-0000-0000-0000-000000000062}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DrawSplit", "src\DrawSplit\DrawSplit.csproj", "{26BA5569-0000-0000-0000-000000000064}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RentRollArchive", "src\RentRollArchive\RentRollArchive.csproj", "{35A04AA5-0000-0000-0000-000000000066}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DelinquencyPublish", "src\DelinquencyPublish\DelinquencyPublish.csproj", "{01A81E7B-0000-0000-0000-000000000068}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PropertyNotify", "src\PropertyNotify\PropertyNotify.csproj", "{204C818E-0000-0000-0000-00000000006A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankFileExport", "src\BankFileExport\BankFileExport.csproj", "{11B93F08-0000-0000-0000-00000000006C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PropertyImport", "src\PropertyImport\PropertyImport.csproj", "{6E01DF8E-0000-0000-0000-00000000006E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CollateralPurge", "src\CollateralPurge\CollateralPurge.csproj", "{767F1027-0000-0000-0000-000000000070}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingExtract", "src\BoardingExtract\BoardingExtract.csproj", "{4CE73F49-0000-0000-0000-000000000072}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServicingReconcile", "src\ServicingReconcile\ServicingReconcile.csproj", "{4597A07C-0000-0000-0000-000000000074}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CollateralSplit", "src\CollateralSplit\CollateralSplit.csproj", "{29A6A6C8-0000-0000-0000-000000000076}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CustodialPublish", "src\CustodialPublish\CustodialPublish.csproj", "{533FB8E7-0000-0000-0000-000000000078}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PortfolioIndex", "src\PortfolioIndex\PortfolioIndex.csproj", "{086A93A7-0000-0000-0000-00000000007A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillTransform", "src\TaxBillTransform\TaxBillTransform.csproj", "{22D083B7-0000-0000-0000-00000000007C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RentRollIndex", "src\RentRollIndex\RentRollIndex.csproj", "{6AA91991-0000-0000-0000-00000000007E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PayoffSync", "src\PayoffSync\PayoffSync.csproj", "{28BAEC01-0000-0000-0000-000000000080}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BorrowerMerge", "src\BorrowerMerge\BorrowerMerge.csproj", "{727A9F06-0000-0000-0000-000000000082}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AppraisalIndex", "src\AppraisalIndex\AppraisalIndex.csproj", "{485D129C-0000-0000-0000-000000000084}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PropertyMerge", "src\PropertyMerge\PropertyMerge.csproj", "{4C38CC25-0000-0000-0000-000000000086}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LockboxConvert", "src\LockboxConvert\LockboxConvert.csproj", "{591C94F9-0000-0000-0000-000000000088}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CovenantIndex", "src\CovenantIndex\CovenantIndex.csproj", "{34D93E5D-0000-0000-0000-00000000008A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AppraisalImport", "src\AppraisalImport\AppraisalImport.csproj", "{2998B5CA-0000-0000-0000-00000000008C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LockboxStage", "src\LockboxStage\LockboxStage.csproj", "{003E1113-0000-0000-0000-00000000008E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PortfolioSweep", "src\PortfolioSweep\PortfolioSweep.csproj", "{1FB33002-0000-0000-0000-000000000090}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DisbursementPublish", "src\DisbursementPublish\DisbursementPublish.csproj", "{38347278-0000-0000-0000-000000000092}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingTransform", "src\BoardingTransform\BoardingTransform.csproj", "{424FCA4E-0000-0000-0000-000000000094}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DrawValidate", "src\DrawValidate\DrawValidate.csproj", "{6CA7A789-0000-0000-0000-000000000096}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RentRollExport", "src\RentRollExport\RentRollExport.csproj", "{2CDC24BC-0000-0000-0000-000000000098}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemittanceSync", "src\RemittanceSync\RemittanceSync.csproj", "{0974E601-0000-0000-0000-00000000009A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CovenantAudit", "src\CovenantAudit\CovenantAudit.csproj", "{1B3006A5-0000-0000-0000-00000000009C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InvestorPurge", "src\InvestorPurge\InvestorPurge.csproj", "{07FAAF71-0000-0000-0000-00000000009E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillSplit", "src\TaxBillSplit\TaxBillSplit.csproj", "{7DBA134B-0000-0000-0000-0000000000A0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaxBillPost", "src\TaxBillPost\TaxBillPost.csproj", "{7B271A3F-0000-0000-0000-0000000000A2}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AppraisalValidate", "src\AppraisalValidate\AppraisalValidate.csproj", "{62C4C156-0000-0000-0000-0000000000A4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WatchlistImport", "src\WatchlistImport\WatchlistImport.csproj", "{7DD36CA9-0000-0000-0000-0000000000A6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PortfolioPublish", "src\PortfolioPublish\PortfolioPublish.csproj", "{1BD18F90-0000-0000-0000-0000000000A8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DrawExtract", "src\DrawExtract\DrawExtract.csproj", "{3B6A3D74-0000-0000-0000-0000000000AA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingDispatch", "src\BoardingDispatch\BoardingDispatch.csproj", "{3C2C9B49-0000-0000-0000-0000000000AC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EscrowArchive", "src\EscrowArchive\EscrowArchive.csproj", "{20189447-0000-0000-0000-0000000000AE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PortfolioMerge", "src\PortfolioMerge\PortfolioMerge.csproj", "{4AC280DA-0000-0000-0000-0000000000B0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WatchlistStage", "src\WatchlistStage\WatchlistStage.csproj", "{3DD7D059-0000-0000-0000-0000000000B2}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InvestorConvert", "src\InvestorConvert\InvestorConvert.csproj", "{137812C2-0000-0000-0000-0000000000B4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankFileExtract", "src\BankFileExtract\BankFileExtract.csproj", "{368DB1DA-0000-0000-0000-0000000000B6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InvestorReconcile", "src\InvestorReconcile\InvestorReconcile.csproj", "{3409989A-0000-0000-0000-0000000000B8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanTapeRebuild", "src\LoanTapeRebuild\LoanTapeRebuild.csproj", "{780D5B9B-0000-0000-0000-0000000000BA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BoardingArchive", "src\BoardingArchive\BoardingArchive.csproj", "{6340D886-0000-0000-0000-0000000000BC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsuranceExport", "src\InsuranceExport\InsuranceExport.csproj", "{3E599713-0000-0000-0000-0000000000BE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServicingImport", "src\ServicingImport\ServicingImport.csproj", "{3E671E14-0000-0000-0000-0000000000C0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TrailingDocPost", "src\TrailingDocPost\TrailingDocPost.csproj", "{740520EC-0000-0000-0000-0000000000C2}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankFileMerge", "src\BankFileMerge\BankFileMerge.csproj", "{54085003-0000-0000-0000-0000000000C4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PropertyStage", "src\PropertyStage\PropertyStage.csproj", "{7AF709AA-0000-0000-0000-0000000000C6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankFileNotify", "src\BankFileNotify\BankFileNotify.csproj", "{02C3F18A-0000-0000-0000-0000000000C8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DrawStage", "src\DrawStage\DrawStage.csproj", "{18030CBB-0000-0000-0000-0000000000CA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BorrowerSweep", "src\BorrowerSweep\BorrowerSweep.csproj", "{1E3E20D2-0000-0000-0000-0000000000CC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanTapeSync", "src\LoanTapeSync\LoanTapeSync.csproj", "{6A0CA96C-0000-0000-0000-0000000000CE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsuranceSplit", "src\InsuranceSplit\InsuranceSplit.csproj", "{50CC9D64-0000-0000-0000-0000000000D0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DrawReconcile", "src\DrawReconcile\DrawReconcile.csproj", "{6C8D4AA4-0000-0000-0000-0000000000D2}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServicingMerge", "src\ServicingMerge\ServicingMerge.csproj", "{21FC62BD-0000-0000-0000-0000000000D4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RentRollConvert", "src\RentRollConvert\RentRollConvert.csproj", "{1203063C-0000-0000-0000-0000000000D6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DisbursementDispatch", "src\DisbursementDispatch\DisbursementDispatch.csproj", "{540B9070-0000-0000-0000-0000000000D8}"
+EndProject
+Global
+EndGlobal
