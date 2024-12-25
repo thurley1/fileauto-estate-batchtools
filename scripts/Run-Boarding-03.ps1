@@ -10,3 +10,4 @@ $inbound = "\\fileshare01\inbound\boarding\cycle03"
 & "D:\Apps\BoardingPublish\BoardingPublish.exe" /daily
 
 robocopy $inbound "$env:ARCHIVE_ROOT\boarding\cycle03" /MOV /NJH /NJS
+# rev 14
